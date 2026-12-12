@@ -1,0 +1,3 @@
+(executables
+ (names solution07)
+ (libraries containers re))
